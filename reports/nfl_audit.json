@@ -6,20 +6,20 @@
   "selected_home_advantage": 30,
   "learning_rate": 0.02,
   "baseline": {
-    "games": 1105,
-    "correct": 711,
-    "accuracy_percent": 64.3439,
-    "brier": 0.225189,
-    "log_loss": 0.642659
+    "games": 1107,
+    "correct": 713,
+    "accuracy_percent": 64.4083,
+    "brier": 0.224978,
+    "log_loss": 0.64222
   },
   "new_model": {
-    "games": 1105,
-    "correct": 730,
-    "accuracy_percent": 66.0633,
-    "brier": 0.219197,
-    "log_loss": 0.628127
+    "games": 1107,
+    "correct": 732,
+    "accuracy_percent": 66.1247,
+    "brier": 0.21902,
+    "log_loss": 0.627753
   },
-  "improvement_pp": 1.7194,
+  "improvement_pp": 1.7164,
   "target_70_reached": false,
   "target_75_reached": false,
   "target_80_reached": false,
